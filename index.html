@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Door Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Field Tracker</h1>
+
+    <div class="card">
+      <div class="label">Doors Knocked</div>
+      <div class="counter">
+        <button onclick="change('doors', -1)">-</button>
+        <div id="doors">0</div>
+        <button onclick="change('doors', 1)">+</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="label">Quotes Given</div>
+      <div class="counter">
+        <button onclick="change('quotes', -1)">-</button>
+        <div id="quotes">0</div>
+        <button onclick="change('quotes', 1)">+</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="label">Sales Made</div>
+      <div class="counter">
+        <button onclick="change('sales', -1)">-</button>
+        <div id="sales">0</div>
+        <button onclick="change('sales', 1)">+</button>
+      </div>
+    </div>
+
+    <button class="reset" onclick="resetAll()">Reset All</button>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
